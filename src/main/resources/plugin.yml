@@ -1,0 +1,15 @@
+name: OrangeCustomItems
+version: 1.1.0
+main: com.orangemc.customitems.OrangeCustomItems
+api-version: '1.21'
+author: OrangeMC
+description: OrangeMC custom consumables and special items.
+commands:
+  oci:
+    description: Give OrangeMC custom items
+    usage: /oci give <player> <item_id>
+    permission: orangecustomitems.admin
+permissions:
+  orangecustomitems.admin:
+    description: Allows managing OrangeMC custom items
+    default: op
